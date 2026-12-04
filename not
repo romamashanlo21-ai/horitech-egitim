@@ -1,0 +1,14 @@
+öğrendiğim şeyler
+1 - git status
+Git deposundaki dosyaların mevcut durumunu gösterir.
+2 - git add <dosya>
+Belirtilen dosyayı commit için hazırlar.
+
+3 - git commit -m "mesaj"
+Değişiklikleri açıklama mesajıyla kaydeder.
+
+4 - git branch <dal-adı>
+Yeni bir branch (dal) oluşturur.
+
+5- git push
+Yerel değişiklikleri uzak GitHub deposuna gönderir.
